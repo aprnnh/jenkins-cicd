@@ -2,7 +2,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 
 
 def message():
-    return "Hello from my Jenkins CI/CD pipeline!"
+    return "Hello from my Jenkins CI/CD pipeline, version 2!"
 
 
 class Handler(BaseHTTPRequestHandler):
